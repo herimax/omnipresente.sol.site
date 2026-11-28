@@ -48,6 +48,17 @@ const links = [
 const versos = [
   // ← Agrega más versos aquí duplicando el objeto en el array "versos"
   {
+    texto: `"No fueron uno
+no fueron dos
+No fueron tres....
+
+Fueron las veces que lo intentamos,
+hasta el estrés,
+mundo al revés.
+Amarte me salió muy caro,
+abrirme la puerta a un corazón que no tiene reparo."`,
+  },
+  {
     texto: `"Todos tenemos un precio que hay que pagar
 siempre tocamos el lodo antes de avanzar
 un sacrificio que lamentar y no lo puedes 
