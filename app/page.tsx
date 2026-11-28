@@ -172,6 +172,10 @@ export default function LinktreePage() {
           <div className="grid grid-cols-1 gap-4">
             <YouTubeEmbed 
               videoId="yGsYL2pdM20" 
+              title="Hyperliquid" 
+            />
+            <YouTubeEmbed 
+              videoId="VDoJryMlaAY" 
               title="Video de Herimax" 
             />
             <YouTubeEmbed 
@@ -184,10 +188,6 @@ export default function LinktreePage() {
             />
             <YouTubeEmbed 
               videoId="jIETYIoXWO4" 
-              title="Video de Herimax" 
-            />
-            <YouTubeEmbed 
-              videoId="VDoJryMlaAY" 
               title="Video de Herimax" 
             />
           </div>
