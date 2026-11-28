@@ -186,6 +186,10 @@ export default function LinktreePage() {
               videoId="jIETYIoXWO4" 
               title="Video de Herimax" 
             />
+            <YouTubeEmbed 
+              videoId="VDoJryMlaAY" 
+              title="Video de Herimax" 
+            />
           </div>
         </section>
 
